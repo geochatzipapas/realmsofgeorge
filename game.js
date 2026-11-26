@@ -239,7 +239,7 @@ function buildMenu(){
  const go=fn=>{if(mode==='panel')closePanel(true);if(mode!=='walk')return;fn()};
  WORLD.houses.concat(WORLD.island).filter(h=>h.id!=='dark').forEach(h=>add((ICON[h.id]||'•')+' '+escH(getSec(h.id).title),h.region,()=>go(()=>openSection(h.id))));
  add('✉ '+escH(getSec('contact').title),TH.regions[TH.contactKind],()=>go(()=>{const s=getSec('contact'),c=TH.contactKind;openPanel({title:s.title,sub:TH.regions[c],kind:c,html:'<h2>'+escH(s.title)+'</h2><div class="rg">'+escH(TH.regions[c])+'</div>'+md(s.text)})}));
- add('✎ Edit','change or add your data',()=>go(()=>openEditor()),'sep');
+ if(location.hash==='#edit')add('✎ Edit','change or add your data',()=>go(()=>openEditor()),'sep');
  if(TH.upside)add('🌀 Upside Down: '+(UDon()?'On':'Off'),'enter the other side',()=>{LS('cvvillage.ud',UDon()?'0':'1');buildMenu()},'top');
  add('❄ Snow: '+snowLabel(),'tap to switch Auto / On / Off',snowCycle)}
 
@@ -261,7 +261,7 @@ function showIntro(){
  $('itxt').innerHTML='<b>~ HOW TO TRAVEL ~</b>'
   +'<p>⬆⬇⬅➡ / WASD – walk along the roads <span class="tc">(touch: use the arrows)</span></p>'
   +'<p>🏠 Stand under a door and press ▲ – step inside</p>'
-  +'<p>🙂 Face button (top right) – menu, ✎ Edit, 🎨 world</p>'
+  +'<p>🙂 Face button (top right) – menu, 🎨 world</p>'
   +'<p>🗺 Every house is a region of '+escH(t.name)+'</p>'
   +'<p>'+escH(t.mount.back.split(' ')[0])+' '+escH(t.hint)+'</p>'
   +'<p>⛵ Walk onto the boat at the pier – contact</p>'
@@ -329,3 +329,5 @@ function frame(ts){
  if(m&&THEMES[m[1]]){TH=THEMES[m[1]];applyCss();rebuild(true);$('themes').style.display='none';$('intro').style.display='none';setMode('walk')}
  else showThemes();
  requestAnimationFrame(frame)})();
+
+addEventListener('hashchange',()=>{if(WORLD)buildMenu()});
