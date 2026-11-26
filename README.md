@@ -1,8 +1,6 @@
-Realms of George · Interactive CV
+🏘️ Realms of George · Interactive CV
 
 A pixel-art, top-down 2D interactive CV. Walk a little grey-haired hero around a fantasy world, and enter each house to read a section of my résumé.
-
-Live: https://YOUR-USERNAME.github.io/YOUR-REPO/
 
 Worlds
 
@@ -42,10 +40,9 @@ editor.js       built-in editor and export
 game.js         engine: movement, rooms, sailing, flying, snow
 Run locally
 bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+cd realms-of-george
 python3 -m http.server 8000
-# open http://localhost:8000
+# then open localhost:8000 in your browser
 
 Opening index.html directly also works.
 
@@ -55,7 +52,7 @@ Option A – by hand: edit content.js (name, site title, sections, contact, snow
 
 Option B – built-in editor:
 
-Open the site with #edit at the end of the URL, e.g. https://YOUR-USERNAME.github.io/YOUR-REPO/#edit
+Open the site with #edit at the end of the URL, e.g. your-site-address/#edit
 Face button → ✎ Edit
 Change sections, optionally sync your public GitHub repos into the Repositories section
 Export all → copy the generated code → replace the contents of content.js → commit
@@ -66,7 +63,7 @@ Deploy to GitHub Pages
 Push these files to a public repository
 Settings → Pages → Build and deployment
 Source: Deploy from a branch, branch main, folder / (root)
-After a minute the site is live at https://YOUR-USERNAME.github.io/YOUR-REPO/
+After a minute the site is live on your GitHub Pages address
 Credits
 
 Designed and built by Georgios Chatzipapas. Lord of the Rings, Harry Potter, Game of Thrones and Stranger Things are trademarks of their respective owners; this is a fan-style, non-commercial homage.
