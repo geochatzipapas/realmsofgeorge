@@ -17,7 +17,7 @@ Excellent communication and collaboration skills, facilitating effective cross-f
 
 Seeking a junior data analyst role to apply my skills, learn from experienced professionals and contribute to data-driven decision-making processes.` },
 
-{ id: "experience", title: "Work Experience", text: `- **Computer Science Tutor** – Positive Sign Tutorial Center
+{ id: "experience", title: "Work Experience", text: `- **Computer Science Tutor** – Thetiko Prosimo Tutorial Center
   *2026 – Present*
   Prepares lesson plans for each student’s individualized study plan and keeps a robust calendar of sessions.
 - **Computer Science Tutor** – Evgnosia Tutorial Center
@@ -29,13 +29,19 @@ Seeking a junior data analyst role to apply my skills, learn from experienced pr
 - **Computer Science Tutor** – Akadimos Tutorial Centers
   *2025 – 2026*
   Prepared lesson plans for each student’s individualized study plan and kept a robust calendar of sessions.
+- **Computer Science Tutor** – Epi Tutorial Center
+  *2024 – Present*
+  Prepared lesson plans for each student’s individualized study plan and kept a robust calendar of sessions.
 - **Computer Science Tutor** – Mentor Tutorial Center
   *2024 – Present*
   Prepares lesson plans for each student’s individualized study plan and keeps a robust calendar of sessions.
 - **Computer Science Tutor** – Drimaropoulou Educational Center
   *2024 – Present*
   Prepares lesson plans for each student’s individualized study plan and keeps a robust calendar of sessions.
-- **Computer Science Tutor** – Epignwsis, Athens
+- **Computer Science Tutor** – P, Keratsini
+  *2022-09 – Present*
+  Adjusts wording to students’ abilities, breaking technical information into easily understood terms; tracks and analyzes progress to give feedback to students, parents and educators.
+- **Computer Science Tutor** – Epignwsis, Keratsini
   *2022-09 – Present*
   Adjusts wording to students’ abilities, breaking technical information into easily understood terms; tracks and analyzes progress to give feedback to students, parents and educators.
 - **Professor of Information Technology (part-time)** – Diakrotima, Athens
@@ -50,7 +56,7 @@ Seeking a junior data analyst role to apply my skills, learn from experienced pr
 - **IT Professor (part-time)** – Self-employed, Athens
   *2016-09 – Present*
   Teaches the nationally examined courses AEPP (Informatics) of the General High School and Computer Networks, Computer Programming and Digital Systems of EPAL; prepares candidates from 2nd to 3rd High School; teaches university IT courses and ECDL modules.
-- **Computer Science Tutor (part-time)** – Knowledge Tutorials, Athens
+- **Computer Science Tutor (part-time)** – Epignwseis, Keratsini
   *2015-09 – 2017-12*
   Prepared lesson plans for individualized study plans and organized the session calendar.` },
 
