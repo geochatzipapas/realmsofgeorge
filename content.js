@@ -103,6 +103,9 @@ Seeking a junior data analyst role to apply my skills, learn from experienced pr
 
 { id: "repos", title: "GitHub Repositories", text: `## GitHub: [@geochatzipapas](https://github.com/geochatzipapas)
 
+- **[nesos](https://github.com/geochatzipapas/nesos)**
+  A customizable desktop "island" for Windows & macOS: music, weather, scores, system stats and smart notifications in one floating pill. Modular, themeable, privacy-first. Built with Python + PySide6.
+  *Python*
 - **[uniroll](https://github.com/geochatzipapas/uniroll)**
   UniRoll: a C++ student registry with an ncurses terminal menu for managing students, professors and courses, with CSV storage.
   *C++*
