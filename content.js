@@ -1,23 +1,9 @@
-/* ===== ΕΔΩ ΣΥΜΠΛΗΡΩΝΕΙΣ / ΑΛΛΑΖΕΙΣ ΤΑ ΚΕΙΜΕΝΑ ΣΟΥ =====
-   (Μπορείς να τα αλλάζεις και μέσα από τη σελίδα, από το μενού ✎ Edit.)
-
-   Κάθε περιοχή έχει ένα id (ίδιο σε όλα τα θέματα):
-     personal, experience, education, soft, hard, languages, writing (νησί), repos
-   Η "σκοτεινή" περιοχή (dark) είναι ανενεργή: δεν έχει κείμενο, εμφανίζει τον κακό του κάθε θέματος όταν πλησιάσεις.
-
-   Σύνταξη κειμένου (ανάμεσα σε backticks `...`):
-     ## Υπότιτλος   - στοιχείο λίστας (2 κενά στην αρχή = συνέχεια)   **έντονο**  *πλάγιο*  [κείμενο](https://...)  */
+/* content.js – παράγεται από το ✎ Edit */
 const OWNER = "Georgios Chatzipapas";
-
-/* ---- Όνομα και υπότιτλος του site ---- */
 const SITE_NAME = "Realms of George";
 const SITE_SUB = "Interactive CV";
-
-/* ---- GitHub: το username σου (προσυμπληρώνει το Sync στο ✎ Edit) ---- */
-const GITHUB_USER = "";
-
-/* ---- Χιόνι: αυτόματα από 1 Δεκεμβρίου έως 6 Ιανουαρίου [μήνας, μέρα] ---- */
-const SNOW = { from: [12, 1], to: [1, 6] };
+const GITHUB_USER = "geochatzipapas";
+const SNOW = {"from":[12,1],"to":[1,6]};
 
 const SECTIONS = [
 { id: "personal", title: "Personal Info", text: `**Georgios Chatzipapas**
@@ -115,9 +101,28 @@ Seeking a junior data analyst role to apply my skills, learn from experienced pr
 - **Supplementary tutoring textbook** – Computer Science, 2nd grade of Lyceum
 - **Supplementary tutoring textbook** – Computer Science, 3rd grade of Lyceum` },
 
-{ id: "repos", title: "GitHub Repositories", text: `Open-source projects and experiments live on GitHub.
+{ id: "repos", title: "GitHub Repositories", text: `## GitHub: [@geochatzipapas](https://github.com/geochatzipapas)
 
-*Repository list coming soon.*` }
+- **[uniroll](https://github.com/geochatzipapas/uniroll)**
+  UniRoll: a C++ student registry with an ncurses terminal menu for managing students, professors and courses, with CSV storage.
+  *C++*
+- **[staynest](https://github.com/geochatzipapas/staynest)**
+  StayNest: a full-stack hotel booking system built with FastAPI, SQLAlchemy, JWT auth and a Bootstrap SPA, with unit and integration tests.
+- **[castlequest](https://github.com/geochatzipapas/castlequest)**
+  CastleQuest: an educational tour of a medieval castle town with an interactive map, guided tours, a souvenir shop and background music (Tkinter, pygame, Pillow).
+  *Python*
+- **[medslot](https://github.com/geochatzipapas/medslot)**
+  MedSlot: a Python/Tkinter desktop app for managing clinic appointments with MySQL, including mocked unit tests and UML use case diagrams.
+  *Python*
+- **[red_string](https://github.com/geochatzipapas/red_string)**
+  Detective deduction games in Python: connect clues with red strings, beat the clock, solve 20 linked cases. Παιχνίδια ντετέκτιβ με πίνακα ενδείξεων.
+  *Python*
+- **[ylimou](https://github.com/geochatzipapas/ylimou)**
+  Python/Flask web app for Greek tutoring schools: upload course material and AI (Gemini/Grok) generates notes, Panhellenic-style exams and solutions. Teacher/student/parent roles, attendance, gradebook, assignments, QR enrollment and a built-in ΓΛΩΣΣΑ interpreter.
+  *Python*
+- **[realmsofgeorge](https://github.com/geochatzipapas/realmsofgeorge)**
+  Realms of George is an interactive pixel-art CV. Pick a world (Middle-earth, Wizarding World, Westeros or Hawkins), walk the roads, step into houses to explore my experience, education and skills, sail to the harbour for contact details and fly to the writing island. Pure HTML, CSS and JavaScript. Snow falls at Christmas.
+  *JavaScript*` }
 ];
 
 const CONTACT = { title: "Contact", text: `The white ship has reached the Havens. Send word to me:
@@ -126,5 +131,3 @@ const CONTACT = { title: "Contact", text: `The white ship has reached the Havens
 - 📞 [+30 690 9577 190](tel:+306909577190)
 - 💼 [LinkedIn](https://www.linkedin.com/in/georgios-chatzipapas-431398239/)
 - 📍 Athens, Greece` };
-
-/* Μηνύματα της επιγραφής στην αρχή του δρόμου (εμφανίζονται με τη σειρά καθώς πλησιάζεις) */
